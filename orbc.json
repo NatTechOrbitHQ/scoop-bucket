@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/NatTechOrbitHQ/orbc/releases/download/v0.1.0/orbc_windows_amd64.zip",
+            "bin": [
+                "orbc.exe"
+            ],
+            "hash": "95e503039f5ee2b06cd054c44167dc5cc4a8400257b1240b47df6e49ad1b454a"
+        },
+        "arm64": {
+            "url": "https://github.com/NatTechOrbitHQ/orbc/releases/download/v0.1.0/orbc_windows_arm64.zip",
+            "bin": [
+                "orbc.exe"
+            ],
+            "hash": "09d4bbfd7c32c0b661c2e5428117a4c63073f8ba9e5deaed7addd27e1bfb2ff3"
+        }
+    },
+    "homepage": "https://orbitcloud.co",
+    "license": "Apache-2.0",
+    "description": "Orbit Cloud CLI - deploy and manage your services"
+}
